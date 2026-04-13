@@ -26,6 +26,8 @@ FLAG_GREEN = "#42e08f"
 FLAG_ORANGE = "#ffb15a"
 FLAG_POLE = "#ffffff"
 
+print('my name is hassan zahid butt')
+
 
 class MemoryMazePrototype(tk.Tk):
     def __init__(self):
