@@ -24,6 +24,7 @@ PLAYER_Y = "#ffd066"
 AI_R = "#ff6c86"
 FLAG_GREEN = "#42e08f"
 FLAG_ORANGE = "#ffb15a"
+FLAG_POLE = "#ffffff"
 
 
 class MemoryMazePrototype(tk.Tk):
